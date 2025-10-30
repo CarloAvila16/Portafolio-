@@ -1,0 +1,167 @@
+<!DOCTYPE html>
+<html lang="es" class="scroll-smooth dark">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Carlo Avila</title>
+    <meta name="Carlo Avila" content="Buscas crear tu página web. Contactame! ">
+    <link rel="icon" href="yooo.jpg" type="Imagen/x-icon">
+    <meta name="theme-color" content="#ffffff">
+    <script src="https://cdn.tailwindcss.com"></script>
+    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;700;900&display=swap" rel="stylesheet">
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+    <link rel="stylesheet" href="style.css">
+</head>
+
+<body class="antialiased">
+
+    <nav class="bg-gray-900/80 backdrop-blur-md sticky top-0 z-50 shadow-sm">
+        <div class="container mx-auto px-6 py-3 flex justify-between items-center">
+            <a href="#" class="text-xl font-bold text-white">Mi Portafolio</a>
+            <div class="flex items-center">
+                <div class="hidden md:flex space-x-8">
+                    <a href="#about" class="nav-link text-gray-300 hover:text-indigo-400 transition-colors">Sobre mí</a>
+                    <a href="#projects"
+                        class="nav-link text-gray-300 hover:text-indigo-400 transition-colors">Proyectos</a>
+                </div>
+                <div class="md:hidden ml-4">
+                    <button id="mobile-menu-button" class="text-white focus:outline-none">
+                        <i class="fas fa-bars fa-lg"></i>
+                    </button>
+                </div>
+            </div>
+        </div>
+        <div id="mobile-menu" class="hidden md:hidden px-6 pb-4 bg-gray-800">
+            <a href="#about" class="block py-2 text-gray-300 hover:text-indigo-400">Sobre mí</a>
+            <a href="#projects" class="block py-2 text-gray-300 hover:text-indigo-400">Proyectos</a>
+        </div>
+    </nav>
+
+    <main class="container mx-auto px-6">
+
+        <div class="min-h-screen flex items-center justify-center">
+            
+            <section id="about" class="w-full scroll-reveal">
+                <div class="max-w-5xl mx-auto grid grid-cols-1 md:grid-cols-3 gap-12 items-center">
+
+                    <div class="md:col-span-1 flex flex-col items-center text-center">
+                        <img src="yooo.jpg" alt="Foto de Carlo Avila"
+                            class="w-48 h-48 rounded-full object-cover mb-4 border-4 border-gray-700 shadow-lg">
+                        <h3 class="text-2xl font-bold text-white mt-2">Carlo Avila</h3>
+                    </div>
+
+                    <div class="md:col-span-2">
+                        <h2 class="text-3xl md:text-4xl font-bold text-white mb-4">
+                            Desarrollador Web
+                        </h2>
+                        <p class="text-lg text-gray-300 leading-relaxed">
+                            Soy un desarrollador web con experiencia en la creación de páginas web modernas y eficientes. Mi especialidad es transformar ideas en productos digitales funcionales que ofrezcan una gran experiencia de usuario, utilizando tecnologías como <strong class="font-semibold text-indigo-400">HTML</strong>, <strong class="font-semibold text-indigo-400">CSS</strong> y <strong class="font-semibold text-indigo-400">Firebase</strong>.
+                        </p>
+                        <div class="mt-8 flex items-center gap-4">
+                            <a href="#projects"
+                                class="bg-gray-700 text-white font-bold py-3 px-6 rounded-lg text-center hover:bg-gray-600 transition-colors flex items-center justify-center gap-2">
+                                <i class="fas fa-briefcase"></i>
+                                Mis Proyectos
+                            </a>
+                            <a href="mailto:fabricio1avila@hotmail.com"
+                                class="bg-indigo-600 text-white font-bold py-3 px-6 rounded-lg text-center hover:bg-indigo-700 transition-colors flex items-center justify-center gap-2">
+                                <i class="fas fa-envelope"></i>
+                                Contacto
+                            </a>
+                        </div>
+                    </div>
+
+                </div>
+            </section>
+
+        </div>
+
+
+        <section id="projects" class="section mt-16 mb-32">
+            <h2 class="text-3xl md:text-4xl font-bold text-center mb-12 text-white scroll-reveal">Mis Proyectos</h2>
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-10">
+
+                <div class="card rounded-lg shadow-md overflow-hidden scroll-reveal" style="transition-delay: 400ms;">
+                    <img src="PV.png" alt="Imagen del Proyecto 3"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Punto de Venta</h3>
+                        <p class="text-gray-400 mb-4 h-24">Muy pronto podrás usar nuestro sistema de punto de venta para gestionar tus ventas, inventario y clientes de forma fácil y rápida.
+                        Ideal para negocios que buscan control, eficiencia y reportes en tiempo real.</p>
+                        <div class="mb-4">
+                            <span class="tag">Página Web</span>
+                            <span class="tag">Frontend</span>
+                            <span class="tag">Backend</span>
+                        </div>
+                        <div class="flex justify-center mt-4">
+                            <a href="#" 
+                                class="bg-indigo-600 text-white font-medium py-2 px-6 rounded-lg hover:bg-indigo-700 transition-colors"><i
+                                    class="fas fa-link mr-2"></i>Próximamente</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg shadow-md overflow-hidden scroll-reveal" style="transition-delay: 200ms;">
+                    <img src="img pry2.png" alt="Imagen del Proyecto 2"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Conversor de Unidades Cósmico</h3>
+                        <p class="text-gray-400 mb-4 h-24">Convierte diferentes unidades de medida como longitud, masa, temperatura y tiempo con una interfaz futurista. Una herramienta esencial para tus cálculos diarios con un toque del espacio exterior.</p>
+                        <div class="mb-4">
+                            <span class="tag">Pagina Web</span>
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                            <span class="tag">JavaScript</span>
+                        </div>
+                        <div class="flex justify-center mt-4">
+                            <a href="https://convertidor-de-unidades-f2e59.web.app/" target="_blank"
+                                class="bg-indigo-600 text-white font-medium py-2 px-6 rounded-lg hover:bg-indigo-700 transition-colors"><i
+                                    class="fas fa-link mr-2"></i>Ver Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+                <div class="card rounded-lg shadow-md overflow-hidden scroll-reveal" style="transition-delay: 400ms;">
+                    <img src="123.png" alt="Imagen del Proyecto 3"
+                        class="w-full h-48 object-cover">
+                    <div class="p-6">
+                        <h3 class="text-xl font-bold mb-2 text-white">Guía de Alquimia en Minecraft</h3>
+                        <p class="text-gray-400 mb-4 h-24">Aprende a crear pociones en Minecraft usando una estación de pociones e ingredientes del Nether. 
+                        Con esta guía podrás preparar pociones útiles para mejorar tu aventura.</p>
+                        <div class="mb-4">
+                            <span class="tag">Página Web</span>
+                            <span class="tag">HTML</span>
+                            <span class="tag">CSS</span>
+                        </div>
+                        <div class="flex justify-center mt-4">
+                            <a href="https://pagina-pociones.web.app/" target="_blank"
+                                class="bg-indigo-600 text-white font-medium py-2 px-6 rounded-lg hover:bg-indigo-700 transition-colors"><i
+                                    class="fas fa-link mr-2"></i>Ver Demo</a>
+                        </div>
+                    </div>
+                </div>
+
+            </div>
+        </section>
+
+    </main>
+
+    <footer class="bg-black text-white py-8">
+        <div class="container mx-auto text-center">
+            <div class="flex justify-center space-x-6 mb-4">
+                <a href="https://www.instagram.com/carloaviila/" target="_blank"
+                    class="text-gray-400 hover:text-indigo-400 text-2xl transition-transform hover:scale-125"><i
+                        class="fab fa-instagram"></i></a>
+                <a href="mailto:fabricio1avila@hotmail.com" target="_blank"
+                    class="text-gray-400 hover:text-indigo-400 text-2xl transition-transform hover:scale-125"><i
+                        class="fa-solid fa-envelope"></i></a>
+            </div>
+            <p class="text-sm text-gray-400">&copy; 2025 Carlo Avila. Todos los derechos reservados.</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+
+</html>
